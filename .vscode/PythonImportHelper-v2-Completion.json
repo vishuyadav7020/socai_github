@@ -1,0 +1,575 @@
+[
+    {
+        "label": "torch",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "torch",
+        "description": "torch",
+        "detail": "torch",
+        "documentation": {}
+    },
+    {
+        "label": "Autoencoder",
+        "importPath": "models.autoencoder",
+        "description": "models.autoencoder",
+        "isExtraImport": true,
+        "detail": "models.autoencoder",
+        "documentation": {}
+    },
+    {
+        "label": "Autoencoder",
+        "importPath": "models.autoencoder",
+        "description": "models.autoencoder",
+        "isExtraImport": true,
+        "detail": "models.autoencoder",
+        "documentation": {}
+    },
+    {
+        "label": "Autoencoder",
+        "importPath": "models.autoencoder",
+        "description": "models.autoencoder",
+        "isExtraImport": true,
+        "detail": "models.autoencoder",
+        "documentation": {}
+    },
+    {
+        "label": "Autoencoder",
+        "importPath": "models.autoencoder",
+        "description": "models.autoencoder",
+        "isExtraImport": true,
+        "detail": "models.autoencoder",
+        "documentation": {}
+    },
+    {
+        "label": "encode_log",
+        "importPath": "utils.encoder",
+        "description": "utils.encoder",
+        "isExtraImport": true,
+        "detail": "utils.encoder",
+        "documentation": {}
+    },
+    {
+        "label": "encode_log",
+        "importPath": "utils.encoder",
+        "description": "utils.encoder",
+        "isExtraImport": true,
+        "detail": "utils.encoder",
+        "documentation": {}
+    },
+    {
+        "label": "encode_log",
+        "importPath": "utils.encoder",
+        "description": "utils.encoder",
+        "isExtraImport": true,
+        "detail": "utils.encoder",
+        "documentation": {}
+    },
+    {
+        "label": "encode_log",
+        "importPath": "utils.encoder",
+        "description": "utils.encoder",
+        "isExtraImport": true,
+        "detail": "utils.encoder",
+        "documentation": {}
+    },
+    {
+        "label": "encode_log",
+        "importPath": "utils.encoder",
+        "description": "utils.encoder",
+        "isExtraImport": true,
+        "detail": "utils.encoder",
+        "documentation": {}
+    },
+    {
+        "label": "encode_log",
+        "importPath": "utils.encoder",
+        "description": "utils.encoder",
+        "isExtraImport": true,
+        "detail": "utils.encoder",
+        "documentation": {}
+    },
+    {
+        "label": "encode_log",
+        "importPath": "utils.encoder",
+        "description": "utils.encoder",
+        "isExtraImport": true,
+        "detail": "utils.encoder",
+        "documentation": {}
+    },
+    {
+        "label": "compute_anomaly",
+        "importPath": "utils.anomaly",
+        "description": "utils.anomaly",
+        "isExtraImport": true,
+        "detail": "utils.anomaly",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "config",
+        "description": "config",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "ANOMALY_THRESHOLD",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "LSTMDetector",
+        "importPath": "models.lstm_model",
+        "description": "models.lstm_model",
+        "isExtraImport": true,
+        "detail": "models.lstm_model",
+        "documentation": {}
+    },
+    {
+        "label": "LSTMDetector",
+        "importPath": "models.lstm_model",
+        "description": "models.lstm_model",
+        "isExtraImport": true,
+        "detail": "models.lstm_model",
+        "documentation": {}
+    },
+    {
+        "label": "LSTMDetector",
+        "importPath": "models.lstm_model",
+        "description": "models.lstm_model",
+        "isExtraImport": true,
+        "detail": "models.lstm_model",
+        "documentation": {}
+    },
+    {
+        "label": "LSTMDetector",
+        "importPath": "models.lstm_model",
+        "description": "models.lstm_model",
+        "isExtraImport": true,
+        "detail": "models.lstm_model",
+        "documentation": {}
+    },
+    {
+        "label": "create_sequences",
+        "importPath": "utils.sequence",
+        "description": "utils.sequence",
+        "isExtraImport": true,
+        "detail": "utils.sequence",
+        "documentation": {}
+    },
+    {
+        "label": "create_sequences",
+        "importPath": "utils.sequence",
+        "description": "utils.sequence",
+        "isExtraImport": true,
+        "detail": "utils.sequence",
+        "documentation": {}
+    },
+    {
+        "label": "create_sequences",
+        "importPath": "utils.sequence",
+        "description": "utils.sequence",
+        "isExtraImport": true,
+        "detail": "utils.sequence",
+        "documentation": {}
+    },
+    {
+        "label": "torch.nn",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "torch.nn",
+        "description": "torch.nn",
+        "detail": "torch.nn",
+        "documentation": {}
+    },
+    {
+        "label": "load_logs",
+        "importPath": "utils.parser",
+        "description": "utils.parser",
+        "isExtraImport": true,
+        "detail": "utils.parser",
+        "documentation": {}
+    },
+    {
+        "label": "load_logs",
+        "importPath": "utils.parser",
+        "description": "utils.parser",
+        "isExtraImport": true,
+        "detail": "utils.parser",
+        "documentation": {}
+    },
+    {
+        "label": "load_logs",
+        "importPath": "utils.parser",
+        "description": "utils.parser",
+        "isExtraImport": true,
+        "detail": "utils.parser",
+        "documentation": {}
+    },
+    {
+        "label": "load_logs",
+        "importPath": "utils.parser",
+        "description": "utils.parser",
+        "isExtraImport": true,
+        "detail": "utils.parser",
+        "documentation": {}
+    },
+    {
+        "label": "load_logs",
+        "importPath": "utils.parser",
+        "description": "utils.parser",
+        "isExtraImport": true,
+        "detail": "utils.parser",
+        "documentation": {}
+    },
+    {
+        "label": "load_logs",
+        "importPath": "utils.parser",
+        "description": "utils.parser",
+        "isExtraImport": true,
+        "detail": "utils.parser",
+        "documentation": {}
+    },
+    {
+        "label": "torch.optim",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "torch.optim",
+        "description": "torch.optim",
+        "detail": "torch.optim",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "DataLoader",
+        "importPath": "torch.utils.data",
+        "description": "torch.utils.data",
+        "isExtraImport": true,
+        "detail": "torch.utils.data",
+        "documentation": {}
+    },
+    {
+        "label": "TensorDataset",
+        "importPath": "torch.utils.data",
+        "description": "torch.utils.data",
+        "isExtraImport": true,
+        "detail": "torch.utils.data",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "HybridDetector",
+        "importPath": "inference.hybrid_detector",
+        "description": "inference.hybrid_detector",
+        "isExtraImport": true,
+        "detail": "inference.hybrid_detector",
+        "documentation": {}
+    },
+    {
+        "label": "HybridDetector",
+        "importPath": "inference.hybrid_detector",
+        "description": "inference.hybrid_detector",
+        "isExtraImport": true,
+        "detail": "inference.hybrid_detector",
+        "documentation": {}
+    },
+    {
+        "label": "load_model",
+        "kind": 2,
+        "importPath": "autoencoder.inference.detect",
+        "description": "autoencoder.inference.detect",
+        "peekOfCode": "def load_model():\n    model = Autoencoder(config.INPUT_DIM, config.HIDDEN_DIM, config.LATENT_DIM)\n    model.load_state_dict(torch.load(config.MODEL_PATH))\n    model.eval()\n    return model\ndef detect(log):\n    model = load_model()\n    encoded = torch.tensor([encode_log(log)], dtype=torch.float32)\n    score = compute_anomaly(model, encoded)\n    if score.item() > config.ANOMALY_THRESHOLD:",
+        "detail": "autoencoder.inference.detect",
+        "documentation": {}
+    },
+    {
+        "label": "detect",
+        "kind": 2,
+        "importPath": "autoencoder.inference.detect",
+        "description": "autoencoder.inference.detect",
+        "peekOfCode": "def detect(log):\n    model = load_model()\n    encoded = torch.tensor([encode_log(log)], dtype=torch.float32)\n    score = compute_anomaly(model, encoded)\n    if score.item() > config.ANOMALY_THRESHOLD:\n        return \"⚠️ Anomaly\", score.item()\n    else:\n        return \"✅ Normal\", score.item()",
+        "detail": "autoencoder.inference.detect",
+        "documentation": {}
+    },
+    {
+        "label": "load_model",
+        "kind": 2,
+        "importPath": "autoencoder.inference.detect_lstm",
+        "description": "autoencoder.inference.detect_lstm",
+        "peekOfCode": "def load_model():\n    model = LSTMDetector(input_dim=6)\n    model.load_state_dict(torch.load(\"models/lstm.pth\"))\n    model.eval()\n    return model\ndef detect_sequence(log_sequence):\n    model = load_model()\n    encoded = [encode_log(log) for log in log_sequence]\n    tensor = torch.tensor([encoded], dtype=torch.float32)\n    with torch.no_grad():",
+        "detail": "autoencoder.inference.detect_lstm",
+        "documentation": {}
+    },
+    {
+        "label": "detect_sequence",
+        "kind": 2,
+        "importPath": "autoencoder.inference.detect_lstm",
+        "description": "autoencoder.inference.detect_lstm",
+        "peekOfCode": "def detect_sequence(log_sequence):\n    model = load_model()\n    encoded = [encode_log(log) for log in log_sequence]\n    tensor = torch.tensor([encoded], dtype=torch.float32)\n    with torch.no_grad():\n        score = model(tensor)\n    if score.item() > 0.5:\n        return \"⚠️ Suspicious Sequence\", score.item()\n    else:\n        return \"✅ Normal Sequence\", score.item()",
+        "detail": "autoencoder.inference.detect_lstm",
+        "documentation": {}
+    },
+    {
+        "label": "HybridDetector",
+        "kind": 6,
+        "importPath": "autoencoder.inference.hybrid_detector",
+        "description": "autoencoder.inference.hybrid_detector",
+        "peekOfCode": "class HybridDetector:\n    def __init__(self):\n        self.ae = Autoencoder(input_dim=10, hidden_dim=8, latent_dim=2)\n        self.ae.load_state_dict(torch.load(\"models/autoencoder.pth\"))\n        self.ae.eval()\n        self.lstm = LSTMDetector(input_dim=10)\n        self.lstm.load_state_dict(torch.load(\"models/lstm.pth\"))\n        self.lstm.eval()\n        self.threshold_ae = ANOMALY_THRESHOLD\n    def detect(self, logs):",
+        "detail": "autoencoder.inference.hybrid_detector",
+        "documentation": {}
+    },
+    {
+        "label": "Autoencoder",
+        "kind": 6,
+        "importPath": "autoencoder.models.autoencoder",
+        "description": "autoencoder.models.autoencoder",
+        "peekOfCode": "class Autoencoder(nn.Module):\n    def __init__(self, input_dim, hidden_dim=8, latent_dim=2):\n        super().__init__()\n        self.encoder = nn.Sequential(\n            nn.Linear(input_dim, hidden_dim),\n            nn.ReLU(),\n            nn.Linear(hidden_dim, latent_dim)\n        )\n        self.decoder = nn.Sequential(\n            nn.Linear(latent_dim, hidden_dim),",
+        "detail": "autoencoder.models.autoencoder",
+        "documentation": {}
+    },
+    {
+        "label": "LSTMDetector",
+        "kind": 6,
+        "importPath": "autoencoder.models.lstm_model",
+        "description": "autoencoder.models.lstm_model",
+        "peekOfCode": "class LSTMDetector(nn.Module):\n    def __init__(self, input_dim, hidden_dim=64, num_layers=2):\n        super().__init__()\n        self.lstm = nn.LSTM(\n            input_dim,\n            hidden_dim,\n            num_layers=num_layers,\n            batch_first=True,\n            dropout=0.3\n        )",
+        "detail": "autoencoder.models.lstm_model",
+        "documentation": {}
+    },
+    {
+        "label": "test_autoencoder",
+        "kind": 2,
+        "importPath": "autoencoder.training.test_autoencoder",
+        "description": "autoencoder.training.test_autoencoder",
+        "peekOfCode": "def test_autoencoder():\n    logs = load_logs(\"data/logs.txt\")[50000:50020]\n    # ✅ MUST MATCH TRAINING MODEL\n    model = Autoencoder(input_dim=8, hidden_dim=8, latent_dim=2)\n    model.load_state_dict(torch.load(\"models/autoencoder.pth\"))\n    model.eval()\n    THRESHOLD = 0.02  # 🔥 tune this later\n    for log in logs:\n        encoded = torch.tensor([encode_log(log)], dtype=torch.float32)\n        with torch.no_grad():",
+        "detail": "autoencoder.training.test_autoencoder",
+        "documentation": {}
+    },
+    {
+        "label": "train",
+        "kind": 2,
+        "importPath": "autoencoder.training.test_lstm",
+        "description": "autoencoder.training.test_lstm",
+        "peekOfCode": "def train():\n    # =========================\n    # 🔹 LOAD DATA\n    # =========================\n    logs = load_logs(\"data/logs.txt\")\n    print(f\"Loaded {len(logs)} logs\")\n    # =========================\n    # 🔹 ENCODE\n    # =========================\n    encoded = [encode_log(log) for log in logs]",
+        "detail": "autoencoder.training.test_lstm",
+        "documentation": {}
+    },
+    {
+        "label": "is_normal",
+        "kind": 2,
+        "importPath": "autoencoder.training.train",
+        "description": "autoencoder.training.train",
+        "peekOfCode": "def is_normal(log):\n    # ✅ Balanced NORMAL definition\n    return (\n        log[\"status_code\"] < 400\n        and \"admin\" not in log[\"endpoint\"]\n    )\ndef train_autoencoder():\n    logs = load_logs(\"data/logs.txt\")[:50000]\n    normal_logs = [log for log in logs if is_normal(log)]\n    print(\"Total logs:\", len(logs))",
+        "detail": "autoencoder.training.train",
+        "documentation": {}
+    },
+    {
+        "label": "train_autoencoder",
+        "kind": 2,
+        "importPath": "autoencoder.training.train",
+        "description": "autoencoder.training.train",
+        "peekOfCode": "def train_autoencoder():\n    logs = load_logs(\"data/logs.txt\")[:50000]\n    normal_logs = [log for log in logs if is_normal(log)]\n    print(\"Total logs:\", len(logs))\n    print(\"Normal logs used:\", len(normal_logs))\n    encoded = [encode_log(log) for log in normal_logs]\n    X = torch.tensor(encoded, dtype=torch.float32)\n    dataset = TensorDataset(X)\n    loader = DataLoader(dataset, batch_size=32, shuffle=True)\n    # ✅ IMPORTANT: final architecture",
+        "detail": "autoencoder.training.train",
+        "documentation": {}
+    },
+    {
+        "label": "train",
+        "kind": 2,
+        "importPath": "autoencoder.training.train_lstm",
+        "description": "autoencoder.training.train_lstm",
+        "peekOfCode": "def train():\n    logs = load_logs(\"data/logs.txt\")\n    print(f\"Loaded {len(logs)} logs\")\n    encoded = [encode_log(log) for log in logs]\n    sequences, labels = create_sequences(encoded)\n    X = torch.tensor(sequences, dtype=torch.float32)\n    y = torch.tensor(labels, dtype=torch.float32).unsqueeze(1)\n    # 🔥 BALANCE DATA\n    pos_idx = [i for i, l in enumerate(labels) if l == 1]\n    neg_idx = [i for i, l in enumerate(labels) if l == 0]",
+        "detail": "autoencoder.training.train_lstm",
+        "documentation": {}
+    },
+    {
+        "label": "compute_anomaly",
+        "kind": 2,
+        "importPath": "autoencoder.utils.anomaly",
+        "description": "autoencoder.utils.anomaly",
+        "peekOfCode": "def compute_anomaly(model, x):\n    with torch.no_grad():\n        reconstructed = model(x)\n        loss = ((x - reconstructed) ** 2).mean(dim=1)\n    return loss",
+        "detail": "autoencoder.utils.anomaly",
+        "documentation": {}
+    },
+    {
+        "label": "encode_log",
+        "kind": 2,
+        "importPath": "autoencoder.utils.encoder",
+        "description": "autoencoder.utils.encoder",
+        "peekOfCode": "def encode_log(log):\n    return [\n        log[\"status_code\"] / 1000,\n        # Method\n        1 if log[\"method\"] == \"GET\" else 0,\n        1 if log[\"method\"] == \"POST\" else 0,\n        1 if log[\"method\"] == \"PUT\" else 0,\n        1 if log[\"method\"] == \"DELETE\" else 0,\n        # Endpoint signals\n        1 if \"admin\" in log[\"endpoint\"] else 0,",
+        "detail": "autoencoder.utils.encoder",
+        "documentation": {}
+    },
+    {
+        "label": "parse_log_line",
+        "kind": 2,
+        "importPath": "autoencoder.utils.parser",
+        "description": "autoencoder.utils.parser",
+        "peekOfCode": "def parse_log_line(line):\n    match = log_pattern.search(line)\n    if match:\n        ip, method, endpoint, status_code, size, referrer, response_time = match.groups()\n        return {\n            \"ip\": ip,\n            \"method\": method,\n            \"endpoint\": endpoint,\n            \"status_code\": int(status_code),\n            \"response_size\": int(size),",
+        "detail": "autoencoder.utils.parser",
+        "documentation": {}
+    },
+    {
+        "label": "load_logs",
+        "kind": 2,
+        "importPath": "autoencoder.utils.parser",
+        "description": "autoencoder.utils.parser",
+        "peekOfCode": "def load_logs(file_path):\n    logs = []\n    with open(file_path, \"r\", encoding=\"utf-8\") as f:\n        for line in f:\n            parsed = parse_log_line(line)\n            if parsed:\n                logs.append(parsed)\n    print(f\"✅ Loaded {len(logs)} logs\")\n    return logs",
+        "detail": "autoencoder.utils.parser",
+        "documentation": {}
+    },
+    {
+        "label": "log_pattern",
+        "kind": 5,
+        "importPath": "autoencoder.utils.parser",
+        "description": "autoencoder.utils.parser",
+        "peekOfCode": "log_pattern = re.compile(\n    r'(\\d+\\.\\d+\\.\\d+\\.\\d+)\\s-\\s-\\s\\[.*?\\]\\s\"(\\w+)\\s(.*?)\\sHTTP.*?\"\\s(\\d{3})\\s(\\d+).*?\"(.*?)\"\\s(\\d+)'\n)\ndef parse_log_line(line):\n    match = log_pattern.search(line)\n    if match:\n        ip, method, endpoint, status_code, size, referrer, response_time = match.groups()\n        return {\n            \"ip\": ip,\n            \"method\": method,",
+        "detail": "autoencoder.utils.parser",
+        "documentation": {}
+    },
+    {
+        "label": "create_sequences",
+        "kind": 2,
+        "importPath": "autoencoder.utils.sequence",
+        "description": "autoencoder.utils.sequence",
+        "peekOfCode": "def create_sequences(data, seq_len=5):\n    sequences = []\n    labels = []\n    for i in range(len(data) - seq_len):\n        seq = data[i:i + seq_len]\n        next_item = data[i + seq_len]\n        status = next_item[0] * 1000\n        is_anomaly = 0\n        # 🔥 Strong anomaly rules\n        if status >= 500:",
+        "detail": "autoencoder.utils.sequence",
+        "documentation": {}
+    },
+    {
+        "label": "INPUT_DIM",
+        "kind": 5,
+        "importPath": "autoencoder.config",
+        "description": "autoencoder.config",
+        "peekOfCode": "INPUT_DIM = 10   # 🔥 updated\nHIDDEN_DIM = 8\nLATENT_DIM = 2\nLEARNING_RATE = 0.001\nEPOCHS = 20\nBATCH_SIZE = 32\nMODEL_PATH = \"models/autoencoder.pth\"\nANOMALY_THRESHOLD = 0.08",
+        "detail": "autoencoder.config",
+        "documentation": {}
+    },
+    {
+        "label": "HIDDEN_DIM",
+        "kind": 5,
+        "importPath": "autoencoder.config",
+        "description": "autoencoder.config",
+        "peekOfCode": "HIDDEN_DIM = 8\nLATENT_DIM = 2\nLEARNING_RATE = 0.001\nEPOCHS = 20\nBATCH_SIZE = 32\nMODEL_PATH = \"models/autoencoder.pth\"\nANOMALY_THRESHOLD = 0.08",
+        "detail": "autoencoder.config",
+        "documentation": {}
+    },
+    {
+        "label": "LATENT_DIM",
+        "kind": 5,
+        "importPath": "autoencoder.config",
+        "description": "autoencoder.config",
+        "peekOfCode": "LATENT_DIM = 2\nLEARNING_RATE = 0.001\nEPOCHS = 20\nBATCH_SIZE = 32\nMODEL_PATH = \"models/autoencoder.pth\"\nANOMALY_THRESHOLD = 0.08",
+        "detail": "autoencoder.config",
+        "documentation": {}
+    },
+    {
+        "label": "LEARNING_RATE",
+        "kind": 5,
+        "importPath": "autoencoder.config",
+        "description": "autoencoder.config",
+        "peekOfCode": "LEARNING_RATE = 0.001\nEPOCHS = 20\nBATCH_SIZE = 32\nMODEL_PATH = \"models/autoencoder.pth\"\nANOMALY_THRESHOLD = 0.08",
+        "detail": "autoencoder.config",
+        "documentation": {}
+    },
+    {
+        "label": "EPOCHS",
+        "kind": 5,
+        "importPath": "autoencoder.config",
+        "description": "autoencoder.config",
+        "peekOfCode": "EPOCHS = 20\nBATCH_SIZE = 32\nMODEL_PATH = \"models/autoencoder.pth\"\nANOMALY_THRESHOLD = 0.08",
+        "detail": "autoencoder.config",
+        "documentation": {}
+    },
+    {
+        "label": "BATCH_SIZE",
+        "kind": 5,
+        "importPath": "autoencoder.config",
+        "description": "autoencoder.config",
+        "peekOfCode": "BATCH_SIZE = 32\nMODEL_PATH = \"models/autoencoder.pth\"\nANOMALY_THRESHOLD = 0.08",
+        "detail": "autoencoder.config",
+        "documentation": {}
+    },
+    {
+        "label": "MODEL_PATH",
+        "kind": 5,
+        "importPath": "autoencoder.config",
+        "description": "autoencoder.config",
+        "peekOfCode": "MODEL_PATH = \"models/autoencoder.pth\"\nANOMALY_THRESHOLD = 0.08",
+        "detail": "autoencoder.config",
+        "documentation": {}
+    },
+    {
+        "label": "ANOMALY_THRESHOLD",
+        "kind": 5,
+        "importPath": "autoencoder.config",
+        "description": "autoencoder.config",
+        "peekOfCode": "ANOMALY_THRESHOLD = 0.08",
+        "detail": "autoencoder.config",
+        "documentation": {}
+    },
+    {
+        "label": "detector",
+        "kind": 5,
+        "importPath": "autoencoder.main",
+        "description": "autoencoder.main",
+        "peekOfCode": "detector = HybridDetector()\nsequence = [\n    {\"ip\": \"1.1.1.1\", \"method\": \"POST\", \"endpoint\": \"/usr/login\", \"status_code\": 500},\n    {\"ip\": \"1.1.1.1\", \"method\": \"POST\", \"endpoint\": \"/usr/login\", \"status_code\": 500},\n    {\"ip\": \"1.1.1.1\", \"method\": \"POST\", \"endpoint\": \"/usr/admin\", \"status_code\": 200},\n]\nresults = detector.detect(sequence)\nfor r in results:\n    print(r)",
+        "detail": "autoencoder.main",
+        "documentation": {}
+    },
+    {
+        "label": "sequence",
+        "kind": 5,
+        "importPath": "autoencoder.main",
+        "description": "autoencoder.main",
+        "peekOfCode": "sequence = [\n    {\"ip\": \"1.1.1.1\", \"method\": \"POST\", \"endpoint\": \"/usr/login\", \"status_code\": 500},\n    {\"ip\": \"1.1.1.1\", \"method\": \"POST\", \"endpoint\": \"/usr/login\", \"status_code\": 500},\n    {\"ip\": \"1.1.1.1\", \"method\": \"POST\", \"endpoint\": \"/usr/admin\", \"status_code\": 200},\n]\nresults = detector.detect(sequence)\nfor r in results:\n    print(r)",
+        "detail": "autoencoder.main",
+        "documentation": {}
+    },
+    {
+        "label": "results",
+        "kind": 5,
+        "importPath": "autoencoder.main",
+        "description": "autoencoder.main",
+        "peekOfCode": "results = detector.detect(sequence)\nfor r in results:\n    print(r)",
+        "detail": "autoencoder.main",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "autoencoder.main_hybrid",
+        "description": "autoencoder.main_hybrid",
+        "peekOfCode": "def main():\n    logs = load_logs(\"data/logs.txt\")[50000:50020]\n    detector = HybridDetector()\n    results = detector.detect(logs)\n    for r in results:\n        print(r[\"log\"])\n        print(f\"AE Score: {r['ae_score']:.4f}\")\n        print(f\"LSTM Score: {r['lstm_score']:.4f}\")\n        print(f\"Final Score: {r['final_score']:.4f}\")\n        print(r[\"label\"])",
+        "detail": "autoencoder.main_hybrid",
+        "documentation": {}
+    },
+    {
+        "label": "logs",
+        "kind": 5,
+        "importPath": "autoencoder.test_parser",
+        "description": "autoencoder.test_parser",
+        "peekOfCode": "logs = load_logs(\"data/logs.txt\")\nprint(logs[:3])",
+        "detail": "autoencoder.test_parser",
+        "documentation": {}
+    }
+]

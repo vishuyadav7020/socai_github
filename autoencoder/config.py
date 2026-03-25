@@ -1,0 +1,11 @@
+INPUT_DIM = 10   # 🔥 updated
+HIDDEN_DIM = 8
+LATENT_DIM = 2
+
+LEARNING_RATE = 0.001
+EPOCHS = 20
+BATCH_SIZE = 32
+
+MODEL_PATH = "models/autoencoder.pth"
+
+ANOMALY_THRESHOLD = 0.08

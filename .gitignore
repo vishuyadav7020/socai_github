@@ -1,0 +1,6 @@
+*.log
+autoencoder/data/
+__pycache__/
+*.pyc
+autoencoder/data/logfiles.log/logfiles.log
+autoencoder/data/HDFS.log
